@@ -46,3 +46,12 @@
 [2026-05-13 20:01] Edit → tailwind.config.ts
 [2026-05-13 20:01] Write → components/v2/CORSplit.tsx
 [2026-06-03 10:02] Edit → .gitignore
+[2026-06-03 10:21] Write → components/v2/HeroImageBand.tsx
+[2026-06-03 10:21] Edit → components/v2/TimelineV2.tsx
+[2026-06-03 10:21] Edit → components/v2/CTAV2.tsx
+[2026-06-03 10:21] Write → app/kleos-v3/page.tsx
+[2026-06-03 10:24] Edit → components/v2/MetricsV2.tsx
+[2026-06-03 10:27] Edit → lib/edit-mode/EditToolbar.tsx
+[2026-06-03 10:36] Edit → components/v2/WorkThatDisappearsV2.tsx
+[2026-06-03 11:52] Edit → app/layout.tsx
+[2026-06-03 11:56] Edit → app/layout.tsx
